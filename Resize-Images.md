@@ -1,4 +1,4 @@
-This is the command you use when you want to resize Tiff images and make it usable for Zooniverse. 
+This is the command you use when you want to resize Tiff images and make them usable for the Zooniverse project builder. 
 
 A few things to note. 
 *  This should be run on the command line
