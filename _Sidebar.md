@@ -7,4 +7,4 @@
     * Subject Export
        * [Image Links in Subject Export CSV](https://github.com/judaicadh/cairogeniza/wiki/Image-Links---Subject-Export)
     * [Aggregating Data](https://github.com/judaicadh/cairogeniza/wiki/Aggregation-Tutorial)
-    * [Changing Column Names and Linking Images to Aggregated Data](https://github.com/judaicadh/cairogeniza/wiki/Cleaning-Up-Aggregated-Question-CSV---Phase-I)
+       * [Editing Aggregated Question Data](https://github.com/judaicadh/cairogeniza/wiki/Editing-Aggregation-Question-Data)
