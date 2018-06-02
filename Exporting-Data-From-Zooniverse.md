@@ -10,9 +10,13 @@
 
 6. On this page you can export all the different types of data that the project has available. 
 
-    *  Classification Export - 
-    *  Classification Export - 
-    *  Classification Export - 
-    *  Classification Export - 
+    *  Classification Export - Export data from **all** classifications 
+    *  Workflow Classification Export - Export data from classifications specific workflow
+    *  Subject Export - Export data from the subjects you've uploaded
+    *  Workflow Export - Export about each workflow
+    *  Workflow Contents Export - Export data that is contained within each workflow, such as the help text or images.
+    *  Talk Comments Export - Export data from the talk comments
+    *  Talk Tag Export - Export data from the talk tags
+
 
 
