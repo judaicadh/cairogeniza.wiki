@@ -6,5 +6,5 @@
     * [Exporting Data from The Zooniverse](https://github.com/judaicadh/cairogeniza/wiki/Exporting-Data-From-Zooniverse)
     * Subject Export
        * [Image Links in Subject Export CSV](https://github.com/judaicadh/cairogeniza/wiki/Image-Links---Subject-Export)
-    * [Aggregating Data](https://github.com/judaicadh/cairogeniza/wiki/Aggregation-Tutorial)
-       * [Editing Aggregated Question Data](https://github.com/judaicadh/cairogeniza/wiki/Editing-Aggregation-Question-Data)
+    * [Create Aggregate Data](https://github.com/judaicadh/cairogeniza/wiki/Aggregation-Tutorial)
+       * [Editing Aggregate Question CSV](https://github.com/judaicadh/cairogeniza/wiki/Editing-Aggregation-Question-Data)
