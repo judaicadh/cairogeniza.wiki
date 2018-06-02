@@ -9,6 +9,7 @@ Instructions for Open Refine:
 * Copy the snippet below and paste it into the box labeled "Apply Operation History."
 * Click "Perform Operations" found at the bottom of that box in order to apply the command. 
 * You should see two columns appear, URL 1 and URL 2, URLs in each cell.
+
 `[
   {
     "op": "core/column-split",
