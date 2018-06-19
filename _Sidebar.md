@@ -2,7 +2,7 @@
 * Sorting
   * Images 
     * [Resizing Images](https://github.com/judaicadh/cairogeniza/wiki/Resize-Images) 
-    * [Uploading Images from the Commmand Line](https://github.com/judaicadh/cairogeniza/wiki/Batch-Upload-Images-on-the-Command-Line)
+    * [Uploading Images from the Command Line](https://github.com/judaicadh/cairogeniza/wiki/Batch-Upload-Images-on-the-Command-Line)
   * Data
     * [Exporting Data from The Zooniverse](https://github.com/judaicadh/cairogeniza/wiki/Exporting-Data-From-Zooniverse)
     * Subject Export
