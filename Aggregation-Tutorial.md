@@ -1,7 +1,7 @@
 **Exporting the Data from Zooniverse**
 1. After you log in to Zooniverse, click "lab" in the top bar. 
 2. On the left-hand side, click "Data exports" from the vertical menu.
-3. Request a new classification export. 
+3. Request a new **workflow classification** sorting export. 
 4. Note: if you have changed the workflow in any way, you will need to also request a workflow export. 
 5. The data will come via email and may take 5-10 min depending on how much data you have. 
 
